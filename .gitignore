@@ -1,0 +1,40 @@
+# Credential files
+.env
+.env.*
+credentials.json
+config.json
+*.key
+*.secret
+
+# Log files with potentially sensitive data
+logs/*.log
+logs/*_credits_*.jsonl
+*.log
+
+# Cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.cache/
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files with potential credentials
+*.backup
+scripts/*.py.backup
+*.backup.*
